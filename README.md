@@ -11,7 +11,7 @@ so they can go where a microphone cannot.
 
 - Recorded 12 sessions on myself with a Movesense chest sensor, streamed over
   Bluetooth with my own
-  [dashboard](https://github.com/sumeyye-agac/movesense-ecg-hrv-dashboard).
+  [dashboard](https://github.com/sumeyye-agac/movesense-ecg-hrv-imu-dashboard).
 - Built a two-stage pipeline: transient detection on the accelerometer, then a
   random-forest classifier that labels each transient as cough or not.
 - Audited my own first labelling pass (8 checks), found that its labels came
@@ -311,7 +311,7 @@ Details: [docs/FINDINGS.md](docs/FINDINGS.md#burst-shape-in-the-talking-session)
 
 `data/sessions/` holds 12 sessions of about two minutes each, recorded on
 myself with a chest-worn Movesense sensor, using
-[movesense-ecg-hrv-dashboard](https://github.com/sumeyye-agac/movesense-ecg-hrv-dashboard).
+[movesense-ecg-hrv-imu-dashboard](https://github.com/sumeyye-agac/movesense-ecg-hrv-imu-dashboard).
 Each session is a ZIP with `imu.csv` (accelerometer, gyroscope, magnetometer;
 subscribed at 208 Hz, delivered at about 216 Hz), `meta.json` and a
 per-capture `README.md`.
