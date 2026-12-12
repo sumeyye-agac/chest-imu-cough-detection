@@ -83,7 +83,7 @@ def main() -> None:
     cm = confusion(y, scores)
 
     print(f"  AUC                         {auc:.3f}   95% CI [{lo:.3f}, {hi:.3f}] "
-          f"(session-level bootstrap, n={n_boot})")
+          f"(session-level bootstrap, {n_boot} valid draws)")
     print(f"  sensitivity                 {cm['sensitivity']:.3f}")
     print(f"  specificity                 {cm['specificity']:.3f}")
     print(f"  permutation null            mean {perm_mean:.3f}, max {perm_max:.3f}")

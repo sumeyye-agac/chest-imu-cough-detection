@@ -303,7 +303,7 @@ def main() -> None:
         print(f"\n  [{variant}] {res['n_events']} transients ({res['n_cough_events']} cough, "
               f"{res['n_confound_events']} confound), {res['n_subjects']} subjects")
         print(f"  AUC                         {res['auc']:.3f}   95% CI [{res['auc_ci95'][0]:.3f}, "
-              f"{res['auc_ci95'][1]:.3f}] (subject-level bootstrap, n={res['n_bootstrap']})")
+              f"{res['auc_ci95'][1]:.3f}] (subject-level bootstrap, {res['n_bootstrap']} valid draws)")
         print(f"  sensitivity                 {res['sensitivity']:.3f}")
         print(f"  specificity                 {res['specificity']:.3f}")
         print(f"  permutation null            mean {res['permutation_null_mean']:.3f}, max {res['permutation_null_max']:.3f}")
