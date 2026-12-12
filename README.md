@@ -353,8 +353,6 @@ MIT. See [LICENSE](LICENSE).
 ## References
 
 - Cough-E (EPFL): arXiv:2410.24066. https://arxiv.org/abs/2410.24066
-- NC State OOD-Multimodal-CoughDet dataset: Dryad, DOI 10.5061/dryad.mkkwh717r.
-  https://doi.org/10.5061/dryad.mkkwh717r
 - EPFL edge-AI cough dataset: L. Orlandic et al., "A Multimodal Dataset for
   Automatic Edge-AI Cough Detection", IEEE EMBC 2023,
   doi:10.1109/EMBC40787.2023.10340413. Data: Zenodo 7562332,
